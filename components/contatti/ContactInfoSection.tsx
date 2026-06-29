@@ -1,7 +1,7 @@
-import { FaMapMarkerAlt, FaPhone, FaClock, FaExternalLinkAlt } from 'react-icons/fa'
-import ContactMapWrapper from './ContactMapWrapper'
+import { FaMapMarkerAlt, FaPhone, FaClock, FaWhatsapp } from 'react-icons/fa'
 
 const MAPS_URL = 'https://maps.app.goo.gl/FrVxpqYBjTkkHPYz8'
+const WA_URL = 'https://wa.me/393286674420?text=Buongiorno%2C%20vorrei%20prenotare%20una%20visita%20con%20il%20Dott.%20Baldi.%20Resto%20in%20attesa%20di%20un%20suo%20riscontro.'
 
 const orari = [
   { giorni: 'Lun – Ven', fasce: ['08:30 – 13:00', '15:00 – 20:30'] },
@@ -17,9 +17,15 @@ export default function ContactInfoSection() {
           Dove siamo
         </p>
         <h2 className="font-serif text-[clamp(1.4rem,2.5vw,1.8rem)] font-semibold leading-tight text-navy">
-          Lo studio
+          Vieni a trovarci
         </h2>
         <div className="mt-3 h-0.5 w-8 bg-sage" />
+        <p className="mt-4 text-[0.88rem] leading-relaxed text-body/70">
+          Lo studio si trova a Modugno, a pochi minuti da Bari e comodamente raggiungibile dall&apos;uscita A14 Bari Nord/Modugno. Parcheggio disponibile nelle vicinanze.
+        </p>
+        <p className="mt-3 text-[0.88rem] leading-relaxed text-body/70">
+          Per fissare una visita, chiamami negli orari di apertura, oppure scrivimi su WhatsApp in qualsiasi momento: ti risponderò il prima possibile, anche fuori orario.
+        </p>
       </div>
 
       {/* Info items */}
@@ -37,10 +43,9 @@ export default function ContactInfoSection() {
               href={MAPS_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 text-[0.91rem] leading-snug text-sage underline transition-colors duration-200 hover:text-sage/70"
+              className="text-[0.91rem] leading-snug text-sage underline transition-colors duration-200 hover:text-sage/70"
             >
-              Via Cesare Battisti, 91 - Modugno (BA)
-  
+              Via Cesare Battisti, 91 — Modugno (BA)
             </a>
           </div>
         </div>
@@ -86,11 +91,16 @@ export default function ContactInfoSection() {
         </div>
       </div>
 
-      {/* Mappa */}
-      <div className="h-[300px] overflow-hidden rounded-[5px] border border-sage/20" style={{ isolation: 'isolate' }}>
-        <ContactMapWrapper />
-      </div>
-
+      {/* Bottone WhatsApp */}
+      <a
+        href={WA_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-2.5 self-start rounded-[5px] bg-sage px-5 py-3 text-[0.83rem] font-medium tracking-[0.05em] text-off-white transition-all duration-200 hover:bg-sage/85 hover:-translate-y-px hover:shadow-md"
+      >
+        <FaWhatsapp className="text-[1.1rem]" />
+        Scrivici su WhatsApp
+      </a>
     </div>
   )
 }

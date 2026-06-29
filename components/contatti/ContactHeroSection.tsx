@@ -14,7 +14,7 @@ export default function ContactHeroSection() {
         </h1>
         <div className="mx-auto mb-4 h-0.5 w-10 bg-sage" />
         <p className="text-[0.9rem] text-off-white/55">
-          Siamo a Modugno (BA) — contattaci per fissare un appuntamento
+          A Modugno (BA), a tua disposizione per ogni dubbio o per fissare il primo appuntamento.
         </p>
       </div>
     </div>
